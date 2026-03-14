@@ -1,0 +1,11 @@
+knight
+3
+take-move(1, 2);
+take-move(2, 1);
+take-move(2, -1);
+take-move(1, -2);
+take-move(-1, 2);
+take-move(-2, 1);
+take-move(-2, -1);
+take-move(-1, -2);
+false

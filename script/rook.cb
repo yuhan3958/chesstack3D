@@ -1,0 +1,9 @@
+rook
+5
+take-move(1,0,0) repeat(1);
+take-move(-1,0,0) repeat(1);
+take-move(0,1,0) repeat(1);
+take-move(0,-1,0) repeat(1);
+take-move(0,0,1) repeat(1);
+take-move(0,0,-1) repeat(1);
+false

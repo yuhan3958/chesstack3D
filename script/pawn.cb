@@ -1,0 +1,19 @@
+pawn
+1
+is-white observe(0,1,0) move(0,1,0);
+is-black observe(0,-1,0) move(0,-1,0);
+is-white observe(0,0,1) move(0,0,1);
+is-black observe(0,0,-1) move(0,0,-1);
+is-white enemy(1,1,0) take-move(1,1,0);
+is-white enemy(-1,1,0) take-move(-1,1,0);
+is-white enemy(-1,0,1) take-move(-1,0,1);
+is-white enemy(1,0,1) take-move(1,0,1);
+is-black enemy(-1,-1,0) take-move(-1,-1,0);
+is-black enemy(1,-1,0) take-move(1,-1,0);
+is-black enemy(1,0,-1) take-move(1,0,-1);
+is-black enemy(-1,0,-1) take-move(-1,0,-1);
+true
+queen
+rook
+bishop
+knight
